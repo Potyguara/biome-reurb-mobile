@@ -19,8 +19,8 @@ class _LoginPageState extends ConsumerState<LoginPage> {
 
   bool _obscurePassword = true;
 
-  static const Color _primary = Color(0xFF0B5D2A);
-  static const Color _textDark = Color(0xFF10251A);
+  static const Color _primary = Color(0xFF1E7A05);
+  static const Color _textDark = Color(0xFF1D1F1F);
   static const Color _muted = Color(0xFF68756D);
 
   @override
@@ -96,7 +96,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                     ),
                     const SizedBox(height: 22),
                     const Text(
-                      'BIOME REURB CAMPO',
+                      'AMAZONIKA REURB CAMPO',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: _primary,
@@ -119,7 +119,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                     ),
                     const SizedBox(height: 12),
                     const Text(
-                      'Use o mesmo usuário cadastrado na plataforma BIOME REURB.',
+                      'Use o mesmo usuário cadastrado na plataforma Amazonika REURB.',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: _muted,
@@ -149,7 +149,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                               autocorrect: false,
                               decoration: const InputDecoration(
                                 labelText: 'E-mail',
-                                hintText: 'usuario@biomereurb.com.br',
+                                hintText: 'usuario@exemplo.com',
                                 prefixIcon: Icon(Icons.mail_outline_rounded),
                               ),
                               validator: (value) {
@@ -246,7 +246,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                         SizedBox(width: 8),
                         Flexible(
                           child: Text(
-                            'Login conectado à plataforma oficial BIOME REURB.',
+                            'Login conectado à plataforma oficial Amazonika REURB.',
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               color: _muted,

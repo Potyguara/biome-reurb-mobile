@@ -1,5 +1,5 @@
 name: biome_reurb
-description: Aplicativo BIOME REURB para cadastro social, físico, selagem e coleta offline em projetos de Regularização Fundiária Urbana.
+description: Aplicativo Amazonika REURB para cadastro social, físico, selagem e coleta offline em projetos de Regularização Fundiária Urbana.
 publish_to: "none"
 
 version: 1.0.0+1
@@ -68,6 +68,6 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "assets/icons/logomarca.png"
-  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_background: "#1D1F1F"
   adaptive_icon_foreground: "assets/icons/logomarca.png"
   remove_alpha_ios: true

@@ -179,7 +179,7 @@ class _LoteMapSelectorPageState extends ConsumerState<LoteMapSelectorPage> {
         children: [
           Icon(
             icon,
-            color: onChanged == null ? Colors.grey : const Color(0xFF1B5E20),
+            color: onChanged == null ? Colors.grey : const Color(0xFF1E7A05),
           ),
           const SizedBox(width: 12),
           Expanded(
@@ -242,7 +242,7 @@ class _LoteMapSelectorPageState extends ConsumerState<LoteMapSelectorPage> {
                       'Mapa base',
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
-                        color: Color(0xFF1B5E20),
+                        color: Color(0xFF1E7A05),
                       ),
                     ),
                     const SizedBox(height: 8),

@@ -617,7 +617,7 @@ class _MapaPageState extends ConsumerState<MapaPage> {
         children: [
           Icon(
             icon,
-            color: onChanged == null ? Colors.grey : const Color(0xFF1B5E20),
+            color: onChanged == null ? Colors.grey : const Color(0xFF1E7A05),
           ),
           const SizedBox(width: 12),
           Expanded(
@@ -678,7 +678,7 @@ class _MapaPageState extends ConsumerState<MapaPage> {
                     'Mapa base',
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
-                      color: Color(0xFF1B5E20),
+                      color: Color(0xFF1E7A05),
                     ),
                   ),
                   const SizedBox(height: 8),
@@ -1225,7 +1225,7 @@ class _PremiumMapHeader extends StatelessWidget {
         ),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x22063D1C),
+            color: Color(0x221D1F1F),
             blurRadius: 28,
             offset: Offset(0, 12),
           ),
@@ -1247,7 +1247,7 @@ class _PremiumMapHeader extends StatelessWidget {
                     Text(
                       'Mapa da Coleta',
                       style: TextStyle(
-                        color: Color(0xFF10251A),
+                        color: Color(0xFF1D1F1F),
                         fontSize: 20,
                         fontWeight: FontWeight.w900,
                         letterSpacing: -0.4,
@@ -1283,7 +1283,7 @@ class _PremiumMapHeader extends StatelessWidget {
                 child: _MiniStatusChip(
                   label: 'Lotes',
                   value: lotes.toString(),
-                  color: const Color(0xFF0B5D2A),
+                  color: const Color(0xFF1E7A05),
                 ),
               ),
               const SizedBox(width: 8),
@@ -1347,7 +1347,7 @@ class _HeaderIconButton extends StatelessWidget {
           height: 44,
           child: Icon(
             icon,
-            color: const Color(0xFF0B5D2A),
+            color: const Color(0xFF1E7A05),
           ),
         ),
       ),
@@ -1420,7 +1420,7 @@ class _LayerBadge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = active ? const Color(0xFF0B5D2A) : const Color(0xFF8B9890);
+    final color = active ? const Color(0xFF1E7A05) : const Color(0xFF8B9890);
 
     return Expanded(
       child: Container(
@@ -1470,13 +1470,13 @@ class _MapFloatingButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = active ? const Color(0xFF0B5D2A) : const Color(0xFF10251A);
+    final color = active ? const Color(0xFF1E7A05) : const Color(0xFF1D1F1F);
 
     return Material(
       color: Colors.white.withOpacity(0.95),
       borderRadius: BorderRadius.circular(22),
       elevation: 5,
-      shadowColor: const Color(0x26063D1C),
+      shadowColor: const Color(0x261D1F1F),
       child: InkWell(
         borderRadius: BorderRadius.circular(22),
         onTap: onTap,
@@ -1546,7 +1546,7 @@ class _MapBottomPanel extends StatelessWidget {
         ),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x26063D1C),
+            color: Color(0x261D1F1F),
             blurRadius: 30,
             offset: Offset(0, 14),
           ),
@@ -1561,7 +1561,7 @@ class _MapBottomPanel extends StatelessWidget {
                 child: Text(
                   'Resumo do mapa',
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 18,
                     fontWeight: FontWeight.w900,
                   ),
@@ -1572,7 +1572,7 @@ class _MapBottomPanel extends StatelessWidget {
                 icon: const Icon(Icons.tune_rounded, size: 18),
                 label: const Text('Camadas'),
                 style: TextButton.styleFrom(
-                  foregroundColor: const Color(0xFF0B5D2A),
+                  foregroundColor: const Color(0xFF1E7A05),
                   textStyle: const TextStyle(
                     fontWeight: FontWeight.w900,
                   ),
@@ -1588,7 +1588,7 @@ class _MapBottomPanel extends StatelessWidget {
                   icon: Icons.crop_square_rounded,
                   label: 'Lotes',
                   value: lotes.toString(),
-                  color: const Color(0xFF0B5D2A),
+                  color: const Color(0xFF1E7A05),
                 ),
               ),
               const SizedBox(width: 8),
@@ -1717,7 +1717,7 @@ class _VisibilityPill extends StatelessWidget {
           active ? '$label ativo' : '$label off',
           textAlign: TextAlign.center,
           style: TextStyle(
-            color: active ? const Color(0xFF0B5D2A) : const Color(0xFF8B9890),
+            color: active ? const Color(0xFF1E7A05) : const Color(0xFF8B9890),
             fontSize: 10,
             fontWeight: FontWeight.w900,
           ),
@@ -1743,7 +1743,7 @@ class _MapLoadingView extends StatelessWidget {
             borderRadius: BorderRadius.circular(28),
             boxShadow: const [
               BoxShadow(
-                color: Color(0x16063D1C),
+                color: Color(0x161D1F1F),
                 blurRadius: 24,
                 offset: Offset(0, 12),
               ),
@@ -1800,7 +1800,7 @@ class _EmptyMapView extends StatelessWidget {
                 child: Text(
                   'Mapa da Coleta',
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 22,
                     fontWeight: FontWeight.w900,
                   ),
@@ -1816,7 +1816,7 @@ class _EmptyMapView extends StatelessWidget {
               borderRadius: BorderRadius.circular(32),
               boxShadow: const [
                 BoxShadow(
-                  color: Color(0x14063D1C),
+                  color: Color(0x141D1F1F),
                   blurRadius: 26,
                   offset: Offset(0, 12),
                 ),
@@ -1833,7 +1833,7 @@ class _EmptyMapView extends StatelessWidget {
                   ),
                   child: const Icon(
                     Icons.map_outlined,
-                    color: Color(0xFF0B5D2A),
+                    color: Color(0xFF1E7A05),
                     size: 42,
                   ),
                 ),
@@ -1842,7 +1842,7 @@ class _EmptyMapView extends StatelessWidget {
                   'Nenhum lote preliminar importado',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 22,
                     fontWeight: FontWeight.w900,
                   ),
@@ -1866,7 +1866,7 @@ class _EmptyMapView extends StatelessWidget {
                     icon: const Icon(Icons.image_rounded),
                     label: const Text('Importar ortomosaico MBTiles'),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF0B5D2A),
+                      backgroundColor: const Color(0xFF1E7A05),
                       foregroundColor: Colors.white,
                       elevation: 0,
                       shape: RoundedRectangleBorder(

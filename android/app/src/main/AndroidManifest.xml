@@ -3,7 +3,7 @@
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.CAMERA" />
     <application
-        android:label="biome_reurb"
+        android:label="Amazonika REURB"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -48,12 +48,12 @@ class _SessionLoadingPage extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            CircularProgressIndicator(color: Color(0xFF0B5D2A)),
+            CircularProgressIndicator(color: Color(0xFF1E7A05)),
             SizedBox(height: 18),
             Text(
               'Verificando acesso...',
               style: TextStyle(
-                color: Color(0xFF10251A),
+                color: Color(0xFF1D1F1F),
                 fontWeight: FontWeight.w700,
               ),
             ),

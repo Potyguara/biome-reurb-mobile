@@ -874,7 +874,7 @@ class _SelagemPageState extends ConsumerState<SelagemPage> {
                                   'Lote preliminar vinculado',
                                   style: TextStyle(
                                     fontWeight: FontWeight.bold,
-                                    color: Color(0xFF1B5E20),
+                                    color: Color(0xFF1E7A05),
                                   ),
                                 ),
                                 const SizedBox(height: 8),
@@ -1297,7 +1297,7 @@ class _SelagemPageState extends ConsumerState<SelagemPage> {
                         child: ListTile(
                           leading: const Icon(
                             Icons.qr_code_2,
-                            color: Color(0xFF1B5E20),
+                            color: Color(0xFF1E7A05),
                           ),
                           title: Text(
                             selagem['codigo_selo']?.toString() ?? '',

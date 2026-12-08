@@ -1,4 +1,4 @@
-# BIOME REURB
+# Amazonika REURB (antigo BIOME REURB)
 
 Aplicativo Flutter/Dart para coleta offline-first de dados em projetos de Regularização Fundiária Urbana - REURB.
 

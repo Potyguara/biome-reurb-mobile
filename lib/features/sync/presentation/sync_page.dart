@@ -342,7 +342,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
     }
 
     final nomeArquivo =
-        'BIOME_REURB_CADASTROS_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.xlsx';
+        'AMAZONIKA_REURB_CADASTROS_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.xlsx';
 
     final file = File(p.join(dir.path, nomeArquivo));
 
@@ -429,7 +429,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
       );
 
       final pacoteJson = {
-        'app': 'BIOME REURB',
+        'app': 'Amazonika REURB',
         'tipo_exportacao': 'pacote_completo_zip',
         'versao': '1.0.0',
         'exportado_em': agora.toIso8601String(),
@@ -506,7 +506,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
       }
 
       final nomeZip =
-          'BIOME_REURB_EXPORT_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.zip';
+          'AMAZONIKA_REURB_EXPORT_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.zip';
 
       final zipFile = File(p.join(dir.path, nomeZip));
 
@@ -586,7 +586,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
       final agora = DateTime.now();
 
       final pacote = {
-        'app': 'BIOME REURB',
+        'app': 'Amazonika REURB',
         'tipo_exportacao': 'coleta_campo_json',
         'versao': '1.0.0',
         'exportado_em': agora.toIso8601String(),
@@ -609,7 +609,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
       final dir = await getApplicationDocumentsDirectory();
 
       final nomeArquivo =
-          'biome_reurb_export_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.json';
+          'amazonika_reurb_export_${agora.year}${agora.month.toString().padLeft(2, '0')}${agora.day.toString().padLeft(2, '0')}_${agora.hour.toString().padLeft(2, '0')}${agora.minute.toString().padLeft(2, '0')}${agora.second.toString().padLeft(2, '0')}.json';
 
       final file = File(p.join(dir.path, nomeArquivo));
 
@@ -684,7 +684,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
 
       await SharePlus.instance.share(
         ShareParams(
-          text: 'Exportação BIOME REURB',
+          text: 'Exportação Amazonika REURB',
           files: [
             XFile(path),
           ],
@@ -763,7 +763,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
               style: const TextStyle(
                 fontSize: 25,
                 fontWeight: FontWeight.w900,
-                color: Color(0xFF10251A),
+                color: Color(0xFF1D1F1F),
               ),
             ),
             const SizedBox(height: 4),
@@ -824,7 +824,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
               padding: const EdgeInsets.all(18),
               decoration: BoxDecoration(
                 gradient: const LinearGradient(
-                  colors: [Color(0xFF063D1C), Color(0xFF0B6B31)],
+                  colors: [Color(0xFF1D1F1F), Color(0xFF0B6B31)],
                 ),
                 borderRadius: BorderRadius.circular(24),
               ),
@@ -877,7 +877,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
                           state.syncing ? null : () => _sincronizarAgora(),
                       style: FilledButton.styleFrom(
                         backgroundColor: Colors.white,
-                        foregroundColor: const Color(0xFF0B5D2A),
+                        foregroundColor: const Color(0xFF1E7A05),
                         padding: const EdgeInsets.symmetric(vertical: 15),
                       ),
                       icon: state.syncing
@@ -912,7 +912,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
                   icon: Icons.cloud_done_rounded,
                   label: 'Enviados',
                   value: state.synced,
-                  color: const Color(0xFF0B5D2A),
+                  color: const Color(0xFF1E7A05),
                 ),
                 const SizedBox(width: 9),
                 _statusCard(
@@ -944,7 +944,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
             const Text(
               'Falhas e conflitos',
               style: TextStyle(
-                color: Color(0xFF10251A),
+                color: Color(0xFF1D1F1F),
                 fontSize: 20,
                 fontWeight: FontWeight.w900,
               ),
@@ -962,7 +962,7 @@ class _SyncPageState extends ConsumerState<SyncPage> {
                   children: [
                     Icon(
                       Icons.check_circle_rounded,
-                      color: Color(0xFF0B5D2A),
+                      color: Color(0xFF1E7A05),
                     ),
                     SizedBox(width: 12),
                     Expanded(

@@ -60,7 +60,7 @@ class ReurbReceiptPdfService {
                     crossAxisAlignment: pw.CrossAxisAlignment.start,
                     children: [
                       pw.Text(
-                        'BIOME REURB',
+                        'Amazonika REURB',
                         style: pw.TextStyle(
                           fontSize: 18,
                           fontWeight: pw.FontWeight.bold,
@@ -246,7 +246,7 @@ class ReurbReceiptPdfService {
             ),
             pw.SizedBox(height: 20),
             pw.Text(
-              'Documento gerado automaticamente pelo aplicativo BIOME REURB.',
+              'Documento gerado automaticamente pelo aplicativo Amazonika REURB.',
               style: const pw.TextStyle(
                 fontSize: 8,
                 color: PdfColors.grey700,

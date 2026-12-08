@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  static const Color primary = Color(0xFF1B5E20);
-  static const Color secondary = Color(0xFF2E7D32);
+  static const Color primary = Color(0xFF1E7A05);
+  static const Color secondary = Color(0xFF35A202);
   static const Color background = Color(0xFFF4F7F4);
 
   static ThemeData get lightTheme {

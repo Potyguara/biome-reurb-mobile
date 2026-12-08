@@ -13,9 +13,9 @@ class ProjetosPage extends ConsumerStatefulWidget {
 }
 
 class _ProjetosPageState extends ConsumerState<ProjetosPage> {
-  static const Color _primary = Color(0xFF0B5D2A);
+  static const Color _primary = Color(0xFF1E7A05);
   static const Color _surface = Color(0xFFF6FAF7);
-  static const Color _textDark = Color(0xFF10251A);
+  static const Color _textDark = Color(0xFF1D1F1F);
   static const Color _muted = Color(0xFF68756D);
 
   @override
@@ -184,7 +184,7 @@ class _InfoBanner extends StatelessWidget {
           Icon(
             isOffline ? Icons.cloud_off_rounded : Icons.cloud_done_rounded,
             color:
-                isOffline ? const Color(0xFF9A6500) : const Color(0xFF0B5D2A),
+                isOffline ? const Color(0xFF9A6500) : const Color(0xFF1E7A05),
           ),
           const SizedBox(width: 12),
           Expanded(
@@ -221,7 +221,7 @@ class _ProjectCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const primary = Color(0xFF0B5D2A);
+    const primary = Color(0xFF1E7A05);
 
     return Material(
       color: Colors.white,
@@ -274,7 +274,7 @@ class _ProjectCard extends StatelessWidget {
                         Text(
                           project.name,
                           style: const TextStyle(
-                            color: Color(0xFF10251A),
+                            color: Color(0xFF1D1F1F),
                             fontSize: 18,
                             fontWeight: FontWeight.w900,
                           ),
@@ -393,7 +393,7 @@ class _EmptyState extends StatelessWidget {
           Text(
             'Nenhum projeto autorizado',
             style: TextStyle(
-              color: Color(0xFF10251A),
+              color: Color(0xFF1D1F1F),
               fontSize: 19,
               fontWeight: FontWeight.w900,
             ),
