@@ -158,7 +158,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         .load(force: true);
                   },
                   userName: user?.name ?? 'Cadastrador',
-                  roleLabel: session?.primaryRole ??
+                  roleLabel: session?.primaryRoleLabel ??
                       user?.roleLabel ??
                       'CAMPO',
                   isOffline: session?.isOffline ?? authState.isOffline,
@@ -223,7 +223,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Base Cartográfica',
                         subtitle:
                             'Importar lotes preliminares KML/GeoJSON do aerolevantamento.',
-                        color: const Color(0xFF1565C0),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.baseCartografica,
                           requiresActiveProject: true,
@@ -247,7 +247,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Cadastro Social',
                         subtitle:
                             'Responsável familiar, renda, composição e dados socioeconômicos.',
-                        color: const Color(0xFF00897B),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.cadastroSocial,
                           requiresActiveProject: true,
@@ -259,7 +259,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Cadastro Físico',
                         subtitle:
                             'Edificação, uso, infraestrutura, materiais e habitabilidade.',
-                        color: const Color(0xFF6A1B9A),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.cadastroFisico,
                           requiresActiveProject: true,
@@ -271,7 +271,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Documentos e Fotos',
                         subtitle:
                             'Fachada, documento do imóvel, RG, CPF e comprovantes.',
-                        color: const Color(0xFF455A64),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.documentos,
                           requiresActiveProject: true,
@@ -390,15 +390,8 @@ class _Header extends StatelessWidget {
       margin: const EdgeInsets.fromLTRB(18, 14, 18, 0),
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 20),
       decoration: BoxDecoration(
-        gradient: const LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [
-            _primaryDark,
-            _primary,
-          ],
-        ),
-        borderRadius: BorderRadius.circular(32),
+        color: const Color(0xFF1A1D1C),
+        borderRadius: BorderRadius.circular(24),
         boxShadow: const [
           BoxShadow(
             color: Color(0x331D1F1F),
@@ -420,11 +413,13 @@ class _Header extends StatelessWidget {
                   children: [
                     const Text(
                       'AMAZONIKA REURB CAMPO',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 13,
-                        letterSpacing: 2.5,
-                        fontWeight: FontWeight.w900,
+                        color: Color(0xFF8FE34F),
+                        fontSize: 10.5,
+                        letterSpacing: 1.1,
+                        fontWeight: FontWeight.w800,
                       ),
                     ),
                     const SizedBox(height: 3),
@@ -548,12 +543,11 @@ class _HeaderLogo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 58,
-      height: 58,
-      padding: const EdgeInsets.all(6),
+      width: 54,
+      height: 54,
       decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: Colors.white.withOpacity(0.12)),
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(15),
@@ -655,7 +649,7 @@ class _StatsPanel extends StatelessWidget {
             title: 'Sincronizar',
             value: sync,
             icon: Icons.sync_rounded,
-            color: const Color(0xFF1565C0),
+            color: const Color(0xFF1D1F1F),
           ),
         ),
       ],

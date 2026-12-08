@@ -20,6 +20,26 @@ class MobileSession {
     return projects.first.role;
   }
 
+  /// Rótulo legível do perfil, para exibição (o código continua em [primaryRole]).
+  String get primaryRoleLabel {
+    const labels = {
+      'ADMIN_BIOME': 'Admin Amazonika',
+      'ADMIN': 'Administrador',
+      'CADASTRADOR': 'Cadastrador de campo',
+      'ANALISTA': 'Analista',
+      'ANALISTA_PREFEITURA': 'Analista Prefeitura',
+    };
+    final role = primaryRole.trim();
+    if (role.isEmpty) return 'Equipe de campo';
+    final known = labels[role.toUpperCase()];
+    if (known != null) return known;
+    final words = role.replaceAll('_', ' ').toLowerCase().split(' ');
+    return words
+        .where((w) => w.isNotEmpty)
+        .map((w) => w[0].toUpperCase() + w.substring(1))
+        .join(' ');
+  }
+
   MobileSession copyWith({
     AuthenticatedUser? user,
     List<MobileProject>? projects,
