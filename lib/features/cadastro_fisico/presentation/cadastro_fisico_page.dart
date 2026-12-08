@@ -364,7 +364,7 @@ class _CadastroFisicoPageState extends ConsumerState<CadastroFisicoPage> {
           title,
           style: const TextStyle(
             fontWeight: FontWeight.bold,
-            color: Color(0xFF1B5E20),
+            color: Color(0xFF1E7A05),
           ),
         ),
       ),
@@ -716,7 +716,7 @@ class _CadastroFisicoPageState extends ConsumerState<CadastroFisicoPage> {
                                   'Vínculo geoespacial',
                                   style: TextStyle(
                                     fontWeight: FontWeight.bold,
-                                    color: Color(0xFF1B5E20),
+                                    color: Color(0xFF1E7A05),
                                   ),
                                 ),
                                 const SizedBox(height: 6),
@@ -1041,7 +1041,7 @@ class _CadastroFisicoPageState extends ConsumerState<CadastroFisicoPage> {
                         child: ListTile(
                           leading: const Icon(
                             Icons.home_work,
-                            color: Color(0xFF1B5E20),
+                            color: Color(0xFF1E7A05),
                           ),
                           title: Text(
                             cadastro['codigo_selo']?.toString() ?? '',

@@ -870,7 +870,7 @@ class _DocumentosPageState extends ConsumerState<DocumentosPage> {
                                     height: 52,
                                     child: Icon(
                                       Icons.image_not_supported,
-                                      color: Color(0xFF1B5E20),
+                                      color: Color(0xFF1E7A05),
                                     ),
                                   ),
                           ),

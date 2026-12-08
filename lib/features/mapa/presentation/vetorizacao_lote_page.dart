@@ -58,7 +58,7 @@ class _VetorizacaoLotePageState extends ConsumerState<VetorizacaoLotePage> {
 
   int? _selectedVertexIndex;
 
-  static const Color _primary = Color(0xFF0B5D2A);
+  static const Color _primary = Color(0xFF1E7A05);
   static const Color _surface = Color(0xFFF6FAF7);
 
   static const double _snapToleranceMeters = 0.20;
@@ -484,9 +484,9 @@ class _VetorizacaoLotePageState extends ConsumerState<VetorizacaoLotePage> {
         Polygon(
           points: vertices,
           color: isCurrent
-              ? const Color(0xFF0B5D2A).withValues(alpha: 0.22)
+              ? const Color(0xFF1E7A05).withValues(alpha: 0.22)
               : Colors.orange.withValues(alpha: 0.20),
-          borderColor: isCurrent ? const Color(0xFF0B5D2A) : Colors.orange,
+          borderColor: isCurrent ? const Color(0xFF1E7A05) : Colors.orange,
           borderStrokeWidth: isCurrent ? 4 : 3,
         ),
       );
@@ -1727,7 +1727,7 @@ class _NoOrthomosaicView extends StatelessWidget {
               borderRadius: BorderRadius.circular(32),
               boxShadow: const [
                 BoxShadow(
-                  color: Color(0x16063D1C),
+                  color: Color(0x161D1F1F),
                   blurRadius: 24,
                   offset: Offset(0, 12),
                 ),
@@ -1744,7 +1744,7 @@ class _NoOrthomosaicView extends StatelessWidget {
                   ),
                   child: const Icon(
                     Icons.image_rounded,
-                    color: Color(0xFF0B5D2A),
+                    color: Color(0xFF1E7A05),
                     size: 42,
                   ),
                 ),
@@ -1753,7 +1753,7 @@ class _NoOrthomosaicView extends StatelessWidget {
                   'Ortomosaico obrigatório',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 24,
                     fontWeight: FontWeight.w900,
                   ),
@@ -1777,7 +1777,7 @@ class _NoOrthomosaicView extends StatelessWidget {
                     icon: const Icon(Icons.upload_file_rounded),
                     label: const Text('Importar MBTiles'),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF0B5D2A),
+                      backgroundColor: const Color(0xFF1E7A05),
                       foregroundColor: Colors.white,
                       elevation: 0,
                       shape: RoundedRectangleBorder(
@@ -1830,7 +1830,7 @@ class _CompactVectorHeader extends StatelessWidget {
         ),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x22063D1C),
+            color: Color(0x221D1F1F),
             blurRadius: 24,
             offset: Offset(0, 10),
           ),
@@ -1850,7 +1850,7 @@ class _CompactVectorHeader extends StatelessWidget {
                 Text(
                   'Vetorização do lote',
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 19,
                     fontWeight: FontWeight.w900,
                     letterSpacing: -0.3,
@@ -1923,7 +1923,7 @@ class _CompactVectorPanel extends StatelessWidget {
         ),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x24063D1C),
+            color: Color(0x241D1F1F),
             blurRadius: 28,
             offset: Offset(0, 12),
           ),
@@ -1941,7 +1941,7 @@ class _CompactVectorPanel extends StatelessWidget {
                   child: Text(
                     'Medição do lote',
                     style: TextStyle(
-                      color: Color(0xFF10251A),
+                      color: Color(0xFF1D1F1F),
                       fontSize: 18,
                       fontWeight: FontWeight.w900,
                     ),
@@ -1969,7 +1969,7 @@ class _CompactVectorPanel extends StatelessWidget {
                   expanded
                       ? Icons.keyboard_arrow_down_rounded
                       : Icons.keyboard_arrow_up_rounded,
-                  color: const Color(0xFF0B5D2A),
+                  color: const Color(0xFF1E7A05),
                 ),
               ],
             ),
@@ -1982,7 +1982,7 @@ class _CompactVectorPanel extends StatelessWidget {
                   label: 'Área',
                   value: '$area m²',
                   icon: Icons.crop_square_rounded,
-                  color: const Color(0xFF0B5D2A),
+                  color: const Color(0xFF1E7A05),
                 ),
               ),
               const SizedBox(width: 8),
@@ -2013,7 +2013,7 @@ class _CompactVectorPanel extends StatelessWidget {
                     icon: const Icon(Icons.save_alt_rounded),
                     label: const Text('Rascunho'),
                     style: OutlinedButton.styleFrom(
-                      foregroundColor: const Color(0xFF0B5D2A),
+                      foregroundColor: const Color(0xFF1E7A05),
                       side: const BorderSide(
                         color: Color(0xFFD7E8DC),
                       ),
@@ -2035,7 +2035,7 @@ class _CompactVectorPanel extends StatelessWidget {
                     icon: const Icon(Icons.check_circle_outline_rounded),
                     label: const Text('Concluir'),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF0B5D2A),
+                      backgroundColor: const Color(0xFF1E7A05),
                       foregroundColor: Colors.white,
                       disabledBackgroundColor: const Color(0xFFD8E4DD),
                       disabledForegroundColor: const Color(0xFF849188),
@@ -2153,7 +2153,7 @@ class _LayersSheet extends StatelessWidget {
                       ),
                       child: const Icon(
                         Icons.layers_rounded,
-                        color: Color(0xFF0B5D2A),
+                        color: Color(0xFF1E7A05),
                       ),
                     ),
                     const SizedBox(width: 12),
@@ -2164,7 +2164,7 @@ class _LayersSheet extends StatelessWidget {
                           Text(
                             'Camadas e opções',
                             style: TextStyle(
-                              color: Color(0xFF10251A),
+                              color: Color(0xFF1D1F1F),
                               fontSize: 20,
                               fontWeight: FontWeight.w900,
                             ),
@@ -2201,14 +2201,14 @@ class _LayersSheet extends StatelessWidget {
                         children: [
                           Icon(
                             Icons.link_rounded,
-                            color: Color(0xFF0B5D2A),
+                            color: Color(0xFF1E7A05),
                             size: 20,
                           ),
                           SizedBox(width: 8),
                           Text(
                             'Vínculo do lote vetorizado',
                             style: TextStyle(
-                              color: Color(0xFF10251A),
+                              color: Color(0xFF1D1F1F),
                               fontSize: 14,
                               fontWeight: FontWeight.w900,
                             ),
@@ -2240,7 +2240,7 @@ class _LayersSheet extends StatelessWidget {
                           focusedBorder: OutlineInputBorder(
                             borderRadius: BorderRadius.circular(16),
                             borderSide: const BorderSide(
-                              color: Color(0xFF0B5D2A),
+                              color: Color(0xFF1E7A05),
                               width: 2,
                             ),
                           ),
@@ -2304,7 +2304,7 @@ class _LayersSheet extends StatelessWidget {
                 const Text(
                   'Ações rápidas',
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 15,
                     fontWeight: FontWeight.w900,
                   ),
@@ -2357,7 +2357,7 @@ class _LayersSheet extends StatelessWidget {
                 const Text(
                   'Exibição no mapa',
                   style: TextStyle(
-                    color: Color(0xFF10251A),
+                    color: Color(0xFF1D1F1F),
                     fontSize: 15,
                     fontWeight: FontWeight.w900,
                   ),
@@ -2393,7 +2393,7 @@ class _LayersSheet extends StatelessWidget {
                       children: [
                         const Icon(
                           Icons.image_rounded,
-                          color: Color(0xFF0B5D2A),
+                          color: Color(0xFF1E7A05),
                         ),
                         const SizedBox(width: 10),
                         Expanded(
@@ -2401,7 +2401,7 @@ class _LayersSheet extends StatelessWidget {
                             ortomosaicoNome ?? 'Ortomosaico carregado',
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
-                              color: Color(0xFF0B5D2A),
+                              color: Color(0xFF1E7A05),
                               fontSize: 12,
                               fontWeight: FontWeight.w900,
                             ),
@@ -2439,7 +2439,7 @@ class _SheetInputField extends StatelessWidget {
       controller: controller,
       textCapitalization: TextCapitalization.characters,
       style: const TextStyle(
-        color: Color(0xFF10251A),
+        color: Color(0xFF1D1F1F),
         fontSize: 14,
         fontWeight: FontWeight.w800,
       ),
@@ -2465,7 +2465,7 @@ class _SheetInputField extends StatelessWidget {
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),
           borderSide: const BorderSide(
-            color: Color(0xFF0B5D2A),
+            color: Color(0xFF1E7A05),
             width: 2,
           ),
         ),
@@ -2494,8 +2494,8 @@ class _ToolTile extends StatelessWidget {
     final color = danger
         ? Colors.red
         : active
-            ? const Color(0xFF0B5D2A)
-            : const Color(0xFF10251A);
+            ? const Color(0xFF1E7A05)
+            : const Color(0xFF1D1F1F);
 
     return Material(
       color: active
@@ -2559,7 +2559,7 @@ class _SwitchRow extends StatelessWidget {
                     Text(
                       title,
                       style: const TextStyle(
-                        color: Color(0xFF10251A),
+                        color: Color(0xFF1D1F1F),
                         fontSize: 14,
                         fontWeight: FontWeight.w900,
                       ),
@@ -2578,7 +2578,7 @@ class _SwitchRow extends StatelessWidget {
               ),
               Switch(
                 value: value,
-                activeColor: const Color(0xFF0B5D2A),
+                activeColor: const Color(0xFF1E7A05),
                 onChanged: (_) => onTap(),
               ),
             ],
@@ -2611,7 +2611,7 @@ class _SmallIconButton extends StatelessWidget {
           height: 44,
           child: Icon(
             icon,
-            color: const Color(0xFF0B5D2A),
+            color: const Color(0xFF1E7A05),
           ),
         ),
       ),
@@ -2642,7 +2642,7 @@ class _HeaderMiniBadge extends StatelessWidget {
       child: Text(
         label,
         style: TextStyle(
-          color: active ? const Color(0xFF0B5D2A) : const Color(0xFF8B9890),
+          color: active ? const Color(0xFF1E7A05) : const Color(0xFF8B9890),
           fontSize: 11,
           fontWeight: FontWeight.w900,
         ),
@@ -2717,7 +2717,7 @@ class _CleanStatusBox extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = ok ? const Color(0xFF0B5D2A) : Colors.orange;
+    final color = ok ? const Color(0xFF1E7A05) : Colors.orange;
 
     return Container(
       width: double.infinity,
@@ -2771,7 +2771,7 @@ class _SegmentLabel extends StatelessWidget {
           ),
           boxShadow: const [
             BoxShadow(
-              color: Color(0x22063D1C),
+              color: Color(0x221D1F1F),
               blurRadius: 8,
               offset: Offset(0, 3),
             ),
@@ -2781,7 +2781,7 @@ class _SegmentLabel extends StatelessWidget {
           value,
           textAlign: TextAlign.center,
           style: const TextStyle(
-            color: Color(0xFF0B5D2A),
+            color: Color(0xFF1E7A05),
             fontSize: 11,
             fontWeight: FontWeight.w900,
           ),
@@ -2804,7 +2804,7 @@ class _VertexHandle extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = selected ? Colors.orange : const Color(0xFF0B5D2A);
+    final color = selected ? Colors.orange : const Color(0xFF1E7A05);
     final size = dragging
         ? 44.0
         : selected
@@ -2824,7 +2824,7 @@ class _VertexHandle extends StatelessWidget {
           ),
           boxShadow: const [
             BoxShadow(
-              color: Color(0x33063D1C),
+              color: Color(0x331D1F1F),
               blurRadius: 10,
               offset: Offset(0, 4),
             ),

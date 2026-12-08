@@ -571,7 +571,7 @@ class _BaseCartograficaPageState extends ConsumerState<BaseCartograficaPage> {
                   subtitulo:
                       'Geometrias provenientes de KML/GeoJSON da base cartográfica.',
                   icon: Icons.engineering_rounded,
-                  color: const Color(0xFF1B5E20),
+                  color: const Color(0xFF1E7A05),
                   future: _futureLotesTecnicos!,
                   emptyMessage:
                       'Nenhum lote técnico importado para este projeto.',
@@ -579,7 +579,7 @@ class _BaseCartograficaPageState extends ConsumerState<BaseCartograficaPage> {
                     return ListTile(
                       leading: const Icon(
                         Icons.crop_square,
-                        color: Color(0xFF1B5E20),
+                        color: Color(0xFF1E7A05),
                       ),
                       title: Text(
                         lote['codigo_lote']?.toString() ?? '',

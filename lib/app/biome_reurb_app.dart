@@ -10,7 +10,7 @@ class BiomeReurbApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'BIOME REURB',
+      title: 'Amazonika REURB',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       home: const SessionGate(),

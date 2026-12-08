@@ -338,7 +338,7 @@ class _CadastroSocialPageState extends ConsumerState<CadastroSocialPage> {
           title,
           style: const TextStyle(
             fontWeight: FontWeight.bold,
-            color: Color(0xFF1B5E20),
+            color: Color(0xFF1E7A05),
           ),
         ),
       ),
@@ -723,7 +723,7 @@ class _CadastroSocialPageState extends ConsumerState<CadastroSocialPage> {
                                   'Vínculo geoespacial',
                                   style: TextStyle(
                                     fontWeight: FontWeight.bold,
-                                    color: Color(0xFF1B5E20),
+                                    color: Color(0xFF1E7A05),
                                   ),
                                 ),
                                 const SizedBox(height: 6),
@@ -1098,7 +1098,7 @@ class _CadastroSocialPageState extends ConsumerState<CadastroSocialPage> {
                         child: ListTile(
                           leading: const Icon(
                             Icons.people,
-                            color: Color(0xFF1B5E20),
+                            color: Color(0xFF1E7A05),
                           ),
                           title: Text(
                             cadastro['nome_responsavel']?.toString() ?? '',

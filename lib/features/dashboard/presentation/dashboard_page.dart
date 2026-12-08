@@ -20,10 +20,10 @@ class DashboardPage extends ConsumerStatefulWidget {
 class _DashboardPageState extends ConsumerState<DashboardPage> {
   late Future<Map<String, int>> _futureResumo;
 
-  static const Color _primary = Color(0xFF0B5D2A);
-  static const Color _primaryDark = Color(0xFF063D1C);
+  static const Color _primary = Color(0xFF1E7A05);
+  static const Color _primaryDark = Color(0xFF1D1F1F);
   static const Color _surface = Color(0xFFF6FAF7);
-  static const Color _textDark = Color(0xFF10251A);
+  static const Color _textDark = Color(0xFF1D1F1F);
   static const Color _muted = Color(0xFF68756D);
 
   @override
@@ -100,7 +100,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
         return AlertDialog(
           title: const Text('Encerrar sessão'),
           content: const Text(
-            'Deseja sair do BIOME REURB CAMPO neste dispositivo?',
+            'Deseja sair do Amazonika REURB Campo neste dispositivo?',
           ),
           actions: [
             TextButton(
@@ -158,7 +158,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         .load(force: true);
                   },
                   userName: user?.name ?? 'Cadastrador',
-                  roleLabel: session?.primaryRole ??
+                  roleLabel: session?.primaryRoleLabel ??
                       user?.roleLabel ??
                       'CAMPO',
                   isOffline: session?.isOffline ?? authState.isOffline,
@@ -214,7 +214,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         subtitle: activeProject == null
                             ? 'Selecione o projeto autorizado para iniciar a coleta.'
                             : 'Projeto ativo: ${activeProject.name}',
-                        color: const Color(0xFF0B5D2A),
+                        color: const Color(0xFF1E7A05),
                         onTap: () => _abrirRota(AppRoutes.projetos),
                       ),
                       _PremiumModuleCard(
@@ -223,7 +223,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Base Cartográfica',
                         subtitle:
                             'Importar lotes preliminares KML/GeoJSON do aerolevantamento.',
-                        color: const Color(0xFF1565C0),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.baseCartografica,
                           requiresActiveProject: true,
@@ -235,7 +235,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Selagem',
                         subtitle:
                             'Identificação inicial, status do imóvel, GPS e observações.',
-                        color: const Color(0xFF2E7D32),
+                        color: const Color(0xFF35A202),
                         onTap: () => _abrirRota(
                           AppRoutes.selagem,
                           requiresActiveProject: true,
@@ -247,7 +247,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Cadastro Social',
                         subtitle:
                             'Responsável familiar, renda, composição e dados socioeconômicos.',
-                        color: const Color(0xFF00897B),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.cadastroSocial,
                           requiresActiveProject: true,
@@ -259,7 +259,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Cadastro Físico',
                         subtitle:
                             'Edificação, uso, infraestrutura, materiais e habitabilidade.',
-                        color: const Color(0xFF6A1B9A),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.cadastroFisico,
                           requiresActiveProject: true,
@@ -271,7 +271,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Documentos e Fotos',
                         subtitle:
                             'Fachada, documento do imóvel, RG, CPF e comprovantes.',
-                        color: const Color(0xFF455A64),
+                        color: const Color(0xFF1D1F1F),
                         onTap: () => _abrirRota(
                           AppRoutes.documentos,
                           requiresActiveProject: true,
@@ -283,7 +283,7 @@ class _DashboardPageState extends ConsumerState<DashboardPage> {
                         title: 'Envio ao Cidadão',
                         subtitle:
                             'Gerar e compartilhar comprovante PDF com QR Code.',
-                        color: const Color(0xFF1B5E20),
+                        color: const Color(0xFF1E7A05),
                         onTap: () => _abrirRota(
                           AppRoutes.comprovantesCidadao,
                           requiresActiveProject: true,
@@ -381,8 +381,8 @@ class _Header extends StatelessWidget {
     required this.activeProjectName,
   });
 
-  static const Color _primary = Color(0xFF0B5D2A);
-  static const Color _primaryDark = Color(0xFF063D1C);
+  static const Color _primary = Color(0xFF1E7A05);
+  static const Color _primaryDark = Color(0xFF1D1F1F);
 
   @override
   Widget build(BuildContext context) {
@@ -390,18 +390,11 @@ class _Header extends StatelessWidget {
       margin: const EdgeInsets.fromLTRB(18, 14, 18, 0),
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 20),
       decoration: BoxDecoration(
-        gradient: const LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [
-            _primaryDark,
-            _primary,
-          ],
-        ),
-        borderRadius: BorderRadius.circular(32),
+        color: const Color(0xFF1A1D1C),
+        borderRadius: BorderRadius.circular(24),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x33063D1C),
+            color: Color(0x331D1F1F),
             blurRadius: 28,
             offset: Offset(0, 14),
           ),
@@ -419,12 +412,14 @@ class _Header extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
-                      'BIOME REURB CAMPO',
+                      'AMAZONIKA REURB CAMPO',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 13,
-                        letterSpacing: 2.5,
-                        fontWeight: FontWeight.w900,
+                        color: Color(0xFF8FE34F),
+                        fontSize: 10.5,
+                        letterSpacing: 1.1,
+                        fontWeight: FontWeight.w800,
                       ),
                     ),
                     const SizedBox(height: 3),
@@ -548,12 +543,11 @@ class _HeaderLogo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 58,
-      height: 58,
-      padding: const EdgeInsets.all(6),
+      width: 54,
+      height: 54,
       decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: Colors.white.withOpacity(0.12)),
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(15),
@@ -567,7 +561,7 @@ class _HeaderLogo extends StatelessWidget {
               errorBuilder: (_, __, ___) {
                 return const Icon(
                   Icons.eco_rounded,
-                  color: Color(0xFF0B5D2A),
+                  color: Color(0xFF1E7A05),
                   size: 34,
                 );
               },
@@ -591,7 +585,7 @@ class _LoadingSummaryCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(26),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x12063D1C),
+            color: Color(0x121D1F1F),
             blurRadius: 24,
             offset: Offset(0, 10),
           ),
@@ -637,7 +631,7 @@ class _StatsPanel extends StatelessWidget {
             title: 'Selados',
             value: selagens,
             icon: Icons.qr_code_2_rounded,
-            color: const Color(0xFF0B5D2A),
+            color: const Color(0xFF1E7A05),
           ),
         ),
         const SizedBox(width: 10),
@@ -655,7 +649,7 @@ class _StatsPanel extends StatelessWidget {
             title: 'Sincronizar',
             value: sync,
             icon: Icons.sync_rounded,
-            color: const Color(0xFF1565C0),
+            color: const Color(0xFF1D1F1F),
           ),
         ),
       ],
@@ -689,7 +683,7 @@ class _StatCard extends StatelessWidget {
         ),
         boxShadow: const [
           BoxShadow(
-            color: Color(0x10063D1C),
+            color: Color(0x101D1F1F),
             blurRadius: 18,
             offset: Offset(0, 8),
           ),
@@ -709,7 +703,7 @@ class _StatCard extends StatelessWidget {
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(
-              color: Color(0xFF10251A),
+              color: Color(0xFF1D1F1F),
               fontSize: 26,
               fontWeight: FontWeight.w900,
             ),
@@ -748,7 +742,7 @@ class _SectionTitle extends StatelessWidget {
         Text(
           title,
           style: const TextStyle(
-            color: Color(0xFF10251A),
+            color: Color(0xFF1D1F1F),
             fontSize: 22,
             fontWeight: FontWeight.w900,
             letterSpacing: -0.3,
@@ -805,7 +799,7 @@ class _PremiumModuleCard extends StatelessWidget {
               ),
               boxShadow: const [
                 BoxShadow(
-                  color: Color(0x0D063D1C),
+                  color: Color(0x0D1D1F1F),
                   blurRadius: 18,
                   offset: Offset(0, 8),
                 ),
@@ -834,7 +828,7 @@ class _PremiumModuleCard extends StatelessWidget {
                       Text(
                         '$step · $title',
                         style: const TextStyle(
-                          color: Color(0xFF10251A),
+                          color: Color(0xFF1D1F1F),
                           fontSize: 16,
                           fontWeight: FontWeight.w900,
                         ),
@@ -886,7 +880,7 @@ class _TechnicalCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = locked ? const Color(0xFF8B9890) : const Color(0xFF0B5D2A);
+    final color = locked ? const Color(0xFF8B9890) : const Color(0xFF1E7A05);
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 11),
@@ -930,7 +924,7 @@ class _TechnicalCard extends StatelessWidget {
                         style: TextStyle(
                           color: locked
                               ? const Color(0xFF6D7871)
-                              : const Color(0xFF10251A),
+                              : const Color(0xFF1D1F1F),
                           fontSize: 16,
                           fontWeight: FontWeight.w900,
                         ),
